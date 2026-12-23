@@ -1,4 +1,4 @@
 # Transaction decisions
 - APPROVE: Required checks passed.
-- VERIFY: The transaction needs manual review.
+- VERIFY: An analyst must review the transaction manually.
 - DECLINE: The transaction failed a required check.
